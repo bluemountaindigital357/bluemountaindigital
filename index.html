@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Blue Mountain Digital | Professional websites for businesses</title>
+<meta name="description" content="Blue Mountain Digital builds fast, professional, mobile-friendly websites for businesses. One flat price, delivered in two weeks.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F5F8FB;--surface:#FFFFFF;--ink:#0F2A47;--muted:#4A5B6C;--line:#D9E3EC;
+  --brand:#2563A8;--brand-ink:#FFFFFF;--hero-bg:#0F2A47;--hero-ink:#FFFFFF;--hero-muted:#B9CBDD;
+  --ridge1:#1B4372;--ridge2:#2563A8;
+  color-scheme:light;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0B1B2E;--surface:#112843;--ink:#EAF1F8;--muted:#A7B8C9;--line:#223B58;
+    --brand:#5B9BE0;--brand-ink:#0B1B2E;--hero-bg:#081525;--hero-ink:#FFFFFF;--hero-muted:#A7B8C9;
+    --ridge1:#12335A;--ridge2:#2A6AB0;color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0B1B2E;--surface:#112843;--ink:#EAF1F8;--muted:#A7B8C9;--line:#223B58;
+  --brand:#5B9BE0;--brand-ink:#0B1B2E;--hero-bg:#081525;--hero-ink:#FFFFFF;--hero-muted:#A7B8C9;
+  --ridge1:#12335A;--ridge2:#2A6AB0;color-scheme:dark;
+}
+html{scroll-padding-top:calc(72px + env(safe-area-inset-top,0px));scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.6;font-size:17px;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--hero-bg);z-index:30}
+img,svg{max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--brand);outline-offset:3px;border-radius:4px}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--hero-bg);color:var(--hero-ink)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;text-decoration:none;font-size:1.05rem;letter-spacing:-.01em}
+.nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0}
+.nav ul a{text-decoration:none;font-weight:500;font-size:.95rem;color:var(--hero-muted)}
+.nav ul a:hover{color:#fff}
+.btn{display:inline-block;background:var(--brand);color:var(--brand-ink);font-weight:700;text-decoration:none;padding:13px 24px;border-radius:8px;border:0;font:inherit;font-weight:700;cursor:pointer;transition:transform .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:inherit;border:1.5px solid currentColor}
+.nav .btn{padding:9px 18px;font-size:.92rem}
+.hero{background:var(--hero-bg);color:var(--hero-ink);position:relative;overflow:hidden;padding:84px 0 150px}
+.hero h1{font-size:clamp(2.2rem,6vw,4rem);line-height:1.08;letter-spacing:-.03em;font-weight:800;margin:0 0 22px;max-width:15em}
+.hero p{font-size:1.2rem;color:var(--hero-muted);max-width:34em;margin:0 0 34px}
+.cta{display:flex;flex-wrap:wrap;gap:14px}
+.ridge{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:140px;display:block}
+section{padding:84px 0}
+h2{font-size:clamp(1.7rem,3.6vw,2.4rem);line-height:1.15;letter-spacing:-.02em;margin:0 0 14px;font-weight:800}
+.lead{color:var(--muted);max-width:38em;margin:0 0 44px}
+.grid{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:28px}
+.card h3{margin:0 0 8px;font-size:1.15rem}
+.card p{margin:0;color:var(--muted);font-size:.98rem}
+.steps{counter-reset:s;display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.step{border-top:3px solid var(--brand);padding-top:18px}
+.step::before{counter-increment:s;content:counter(s);font-weight:800;font-size:2rem;color:var(--brand);display:block;line-height:1}
+.step h3{margin:10px 0 6px;font-size:1.1rem}.step p{margin:0;color:var(--muted);font-size:.97rem}
+.work{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.shot{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.mock{height:190px;padding:14px;display:flex;flex-direction:column;gap:8px}
+.mock i{display:block;border-radius:4px;background:rgba(255,255,255,.85)}
+.mock .bar{height:10px;width:35%}.mock .h{height:26px;width:75%;margin-top:14px}.mock .s{height:10px;width:55%;opacity:.6}
+.mock .row{display:flex;gap:8px;margin-top:auto}.mock .row i{flex:1;height:46px;opacity:.55}
+.shot figcaption{padding:16px 20px}.shot b{display:block}.shot span{color:var(--muted);font-size:.92rem}
+.price{background:var(--hero-bg);color:var(--hero-ink);border-radius:16px;padding:44px;display:grid;gap:34px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));align-items:center}
+.price .amt{font-size:clamp(3rem,8vw,4.5rem);font-weight:800;letter-spacing:-.03em;line-height:1}
+.price p{color:var(--hero-muted);margin:8px 0 0}
+.price ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.price li{padding-left:28px;position:relative}
+.price li::before{content:"";position:absolute;left:4px;top:.45em;width:8px;height:14px;border:solid #7FB4EE;border-width:0 3px 3px 0;transform:rotate(45deg) scale(.8);transform-origin:center}
+.price .btn{margin-top:22px}
+.tiers{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));align-items:stretch}
+.tier{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:32px;display:flex;flex-direction:column;position:relative}
+.tier.feat{background:var(--hero-bg);color:var(--hero-ink);border-color:var(--brand);border-width:2px}
+.tier h3{margin:0 0 4px;font-size:1.25rem}
+.tier .tag{color:var(--muted);font-size:.93rem;margin:0 0 18px}
+.tier.feat .tag,.tier.feat li{color:var(--hero-muted)}
+.tier .amt{font-size:2.8rem;font-weight:800;letter-spacing:-.03em;line-height:1;margin-bottom:20px}
+.tier ul{list-style:none;margin:0 0 26px;padding:0;display:grid;gap:10px;font-size:.96rem;flex:1}
+.tier li{padding-left:26px;position:relative;color:var(--muted)}
+.tier li::before{content:"";position:absolute;left:4px;top:.35em;width:7px;height:12px;border:solid var(--brand);border-width:0 3px 3px 0;transform:rotate(45deg)}
+.tier.feat li::before{border-color:#7FB4EE}
+.tier .btn{text-align:center}
+.badge{position:absolute;top:-13px;left:32px;background:var(--brand);color:var(--brand-ink);font-weight:700;font-size:.82rem;padding:4px 12px;border-radius:99px}
+.note{text-align:center;color:var(--muted);margin:26px 0 0;font-size:.95rem}
+.cmp-wrap{display:none}
+.cmp{width:100%;border-collapse:separate;border-spacing:0;background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;font-size:.97rem}
+.cmp th,.cmp td{padding:15px 20px;text-align:center;border-bottom:1px solid var(--line);vertical-align:middle}
+.cmp tbody th{text-align:left;font-weight:600;width:26%}
+.cmp td{color:var(--muted)}
+.cmp thead th{padding:28px 20px 22px;border-bottom:2px solid var(--line);vertical-align:bottom}
+.cmp thead th:first-child{text-align:left;color:var(--muted);font-weight:500}
+.cmp .pn{display:block;font-size:1.15rem;font-weight:800}
+.cmp .pp{display:block;font-size:2rem;font-weight:800;letter-spacing:-.03em;line-height:1.2}
+.cmp .pd{display:block;font-size:.85rem;color:var(--muted);font-weight:400;margin-top:2px}
+.cmp .f{background:color-mix(in srgb,var(--brand) 10%,transparent)}
+.cmp .y{color:var(--brand);font-weight:800;font-size:1.15rem}
+.cmp .n{color:var(--muted);opacity:.6}
+.cmp tfoot td{border-bottom:0;padding:22px 20px}
+.cmp tbody tr:last-child th,.cmp tbody tr:last-child td{border-bottom:1px solid var(--line)}
+@media (min-width:900px){.tiers{display:none}.cmp-wrap{display:block;overflow-x:auto}}
+.contact{text-align:center}
+.contact .lead{margin-inline:auto}
+footer{background:var(--hero-bg);color:var(--hero-muted);padding:34px 0;font-size:.92rem}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+@media (max-width:760px){
+  .nav ul{display:none}
+  section{padding:60px 0}.hero{padding:56px 0 120px}.price{padding:30px 24px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="Blue Mountain Digital home">
+      <svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#2563A8"/><path d="M4 25 12 11l5 8 3-4 8 10z" fill="#fff"/></svg>
+      Blue Mountain Digital
+    </a>
+    <nav aria-label="Main"><ul>
+      <li><a href="#services">Services</a></li><li><a href="#process">Process</a></li><li><a href="#work">Work</a></li><li><a href="#pricing">Pricing</a></li>
+    </ul></nav>
+    <a class="btn" href="#contact">Get a quote</a>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <h1>Websites that make your business look as good as it is.</h1>
+      <p>Blue Mountain Digital designs and builds fast, professional websites for businesses of every size. Choose the package that fits, from same-day launch to fully custom.</p>
+      <div class="cta"><a class="btn" href="#contact">Start your website</a><a class="btn ghost" href="#pricing">See what’s included</a></div>
+    </div>
+    <svg class="ridge" viewBox="0 0 1440 140" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 140V80l180-50 150 60 200-70 220 80 180-60 230 70 280-60v130z" fill="var(--ridge1)"/>
+      <path d="M0 140v-35l220-45 200 55 260-60 240 50 200-40 320 55v60z" fill="var(--ridge2)" opacity=".55"/>
+      <path d="M0 140v-15l300-30 260 35 300-30 280 25 300-20v35z" fill="var(--bg)"/>
+    </svg>
+  </div>
+
+  <section id="services"><div class="wrap">
+    <h2>Everything a business website needs</h2>
+    <p class="lead">We handle design, writing support, build and launch, so you can keep running your business.</p>
+    <div class="grid">
+      <div class="card"><h3>Custom design</h3><p>A look built around your brand, your customers, and your industry, not a recycled template.</p></div>
+      <div class="card"><h3>Works on every screen</h3><p>Phones, tablets, laptops, and large monitors. Your site adapts and stays easy to use.</p></div>
+      <div class="card"><h3>Found on Google</h3><p>Clean structure, fast loading, and basic SEO so local customers can find you.</p></div>
+      <div class="card"><h3>Built to get inquiries</h3><p>Clear calls to action and a contact form that sends leads straight to your inbox.</p></div>
+    </div>
+  </div></section>
+
+  <section id="process" style="background:var(--surface)"><div class="wrap">
+    <h2>From first call to launch in four steps</h2>
+    <p class="lead">A simple process with clear dates, so you always know what happens next.</p>
+    <div class="steps">
+      <div class="step"><h3>Discovery call</h3><p>We learn about your business, goals, and customers.</p></div>
+      <div class="step"><h3>Design preview</h3><p>You review the layout and style before we build.</p></div>
+      <div class="step"><h3>Build and revise</h3><p>We build every page and make one full round of revisions.</p></div>
+      <div class="step"><h3>Launch</h3><p>We connect your domain, test everything, and go live.</p></div>
+    </div>
+  </div></section>
+
+  <section id="work"><div class="wrap">
+    <h2>Sample work across industries</h2>
+    <p class="lead">Concept sites that show how we adapt design to the business.</p>
+    <div class="work">
+      <figure class="shot" style="margin:0"><div class="mock" style="background:#1F5C4A"><i class="bar"></i><i class="h"></i><i class="s"></i><div class="row"><i></i><i></i><i></i></div></div><figcaption><a href="sample-landscaping.html"  style="text-decoration:none"><b>Green Leaf Landscaping &rarr;</b></a><span>Landscaping. Free quote requests and service list.</span></figcaption></figure>
+      <figure class="shot" style="margin:0"><div class="mock" style="background:#B5532A"><i class="bar"></i><i class="h"></i><i class="s"></i><div class="row"><i></i><i></i><i></i></div></div><figcaption><a href="sample-restaurant.html"  style="text-decoration:none"><b>Casa Ember Kitchen &rarr;</b></a><span>Restaurants. Menu highlights and reservations.</span></figcaption></figure>
+      <figure class="shot" style="margin:0"><div class="mock" style="background:#1E2A3A"><i class="bar"></i><i class="h"></i><i class="s"></i><div class="row"><i></i><i></i><i></i></div></div><figcaption><a href="sample-contractors.html"  style="text-decoration:none"><b>Ironwood Construction &rarr;</b></a><span>Contractors. Estimates and project services.</span></figcaption></figure>
+    </div>
+  </div></section>
+
+  <section id="pricing"><div class="wrap">
+    <h2>Packages for every stage of your business</h2>
+    <p class="lead">Flat prices, no monthly surprises. The more personal the design, the more we do for you.</p>
+    <div class="tiers">
+      <div class="tier">
+        <h3>Same-Day</h3><p class="tag">Best for businesses that need a site up today</p>
+        <div class="amt">$1,999</div>
+        <ul>
+          <li>Live within 24 hours</li>
+          <li>Ready-made design built around the services you offer</li>
+          <li>Up to 3 pages</li>
+          <li>Mobile, tablet, and desktop ready</li>
+          <li>You connect your domain and add your own text and photos (we send a step-by-step guide)</li>
+        </ul>
+        <a class="btn ghost" href="#contact">Get it today</a>
+      </div>
+      <div class="tier feat">
+        <span class="badge">Most popular</span>
+        <h3>Custom</h3><p class="tag">Best for businesses that want a site built around their brand</p>
+        <div class="amt">$2,999</div>
+        <ul>
+          <li>Custom design for your brand and industry</li>
+          <li>Up to 5 pages</li>
+          <li>We connect your domain and launch for you</li>
+          <li>Contact form and basic SEO</li>
+          <li>One full round of revisions</li>
+          <li>Delivered in 2 weeks</li>
+        </ul>
+        <a class="btn" href="#contact">Start your site</a>
+      </div>
+      <div class="tier">
+        <h3>Premium</h3><p class="tag">Best for businesses that want us to handle everything</p>
+        <div class="amt">$4,999</div>
+        <ul>
+          <li>Fully bespoke design and layout</li>
+          <li>Up to 10 pages</li>
+          <li>We write and organize your content</li>
+          <li>Advanced SEO and booking or form integrations</li>
+          <li>Three rounds of revisions</li>
+          <li>30 days of support after launch</li>
+        </ul>
+        <a class="btn ghost" href="#contact">Talk to us</a>
+      </div>
+    </div>
+    <div class="cmp-wrap"><table class="cmp">
+<caption class="sr" style="position:absolute;left:-9999px">Package comparison</caption>
+<thead><tr><th scope="col">What you get</th>
+<th scope="col"><span class="pn">Same-Day</span><span class="pp">$1,999</span><span class="pd">Live within 24 hours</span></th>
+<th scope="col" class="f"><span class="pn">Custom</span><span class="pp">$2,999</span><span class="pd">Most popular</span></th>
+<th scope="col"><span class="pn">Premium</span><span class="pp">$4,999</span><span class="pd">Done for you</span></th></tr></thead>
+<tbody>
+<tr><th scope="row">Delivery time</th><td>Within 24 hours</td><td class="f">2 weeks</td><td>3 to 4 weeks</td></tr>
+<tr><th scope="row">Design</th><td>Ready-made, matched to your services</td><td class="f">Custom to your brand</td><td>Fully bespoke layout</td></tr>
+<tr><th scope="row">Pages</th><td>Up to 3</td><td class="f">Up to 5</td><td>Up to 10</td></tr>
+<tr><th scope="row">Works on phone, tablet, desktop</th><td class="y"><span aria-label="Included">&#10003;</span></td><td class="f y"><span aria-label="Included">&#10003;</span></td><td class="y"><span aria-label="Included">&#10003;</span></td></tr>
+<tr><th scope="row">Contact form</th><td class="y"><span aria-label="Included">&#10003;</span></td><td class="f y"><span aria-label="Included">&#10003;</span></td><td class="y"><span aria-label="Included">&#10003;</span></td></tr>
+<tr><th scope="row">Domain connection</th><td>You do it, with our guide</td><td class="f">We do it</td><td>We do it</td></tr>
+<tr><th scope="row">Text and photos</th><td>You provide and add them</td><td class="f">You provide, we place them</td><td>We write and organize them</td></tr>
+<tr><th scope="row">Search engine setup (SEO)</th><td class="n"><span aria-label="Not included">&mdash;</span></td><td class="f">Basic</td><td>Advanced</td></tr>
+<tr><th scope="row">Revision rounds</th><td class="n"><span aria-label="Not included">&mdash;</span></td><td class="f">1 round</td><td>3 rounds</td></tr>
+<tr><th scope="row">Booking and form integrations</th><td class="n"><span aria-label="Not included">&mdash;</span></td><td class="f n"><span aria-label="Not included">&mdash;</span></td><td class="y"><span aria-label="Included">&#10003;</span></td></tr>
+<tr><th scope="row">Support after launch</th><td class="n"><span aria-label="Not included">&mdash;</span></td><td class="f n"><span aria-label="Not included">&mdash;</span></td><td>30 days</td></tr>
+</tbody>
+<tfoot><tr><td></td><td><a class="btn ghost" href="#contact">Get it today</a></td><td class="f"><a class="btn" href="#contact">Start your site</a></td><td><a class="btn ghost" href="#contact">Talk to us</a></td></tr></tfoot>
+</table></div>
+    <p class="note">Not sure which fits? Email us and we’ll recommend one.</p>
+  </div></section>
+
+  <section id="contact" class="contact" style="background:var(--surface)"><div class="wrap">
+    <h2>Ready for a website you’re proud of?</h2>
+    <p class="lead">Tell us about your business and we’ll reply within one business day.</p>
+    <a class="btn" href="mailto:latoyahyman605@gmail.com?subject=Website%20quote">Email latoyahyman605@gmail.com</a>
+  </div></section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Blue Mountain Digital. All rights reserved.</span><span>Professional websites for every industry.</span></div></footer>
+</body>
+</html>
